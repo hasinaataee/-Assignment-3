@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #111;
+    color: #eee;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/movie1.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: crimson;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: gold;
+    color: black;
+}
+
+.navbar {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: crimson;
+}
+
+.section {
+    padding: 60px 10%;
+    background: #111;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: gold;
+}
+
+.dark {
+    background: #000;
+}
+
+.movies {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.movie-card {
+    background: #222;
+    padding: 30px;
+    width: 250px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.7);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    background: crimson;
+}
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+}
+/* Animation */
+.hero h1, .hero p, .btn {
+    animation: fadeDown 1.5s ease;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.movie-card {
+    animation: fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 100px;
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .hero h1 {
+        font-size: 2.2em;
+    }
+
+    .movies {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar a {
+        display: block;
+        margin: 10px 0;
+    }
+}
